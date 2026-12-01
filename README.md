@@ -1,8 +1,8 @@
 # Lab operations and QC dashboard
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://YOUR-APP.streamlit.app)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://lab-ops-qc-dashboard-kj.streamlit.app/)
 
-**Live dashboard:** https://YOUR-APP.streamlit.app (it may take about 30 seconds to wake up if no one has opened it recently)
+**Live dashboard:** https://lab-ops-qc-dashboard-kj.streamlit.app/ (it may take about 30 seconds to wake up if no one has opened it recently)
 
 ![Scorecard with alerts and KPIs](docs/screenshots/scorecard.png)
 
